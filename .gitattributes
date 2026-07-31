@@ -1,0 +1,17 @@
+# Store and check out text files with LF, whatever the contributor's platform.
+# Without this, a Windows checkout rewrites `mvnw` with CRLF and the script
+# becomes unrunnable on the Linux CI runners.
+* text=auto eol=lf
+
+# Windows-only launchers must keep CRLF to stay executable by cmd.exe.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+*.jar  binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.webp binary
+*.ico  binary
+*.pdf  binary
