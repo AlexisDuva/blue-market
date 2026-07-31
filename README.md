@@ -94,3 +94,9 @@ There is no default password: `docker compose up` fails with an explicit message
 
 Out of scope for the MVP: multi-vendor sellers, reviews, recommendations, real payment
 processing, shipping carriers, returns.
+
+---
+
+## License
+
+[MIT](LICENSE) © Alexis Duval
